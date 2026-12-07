@@ -17,31 +17,19 @@
                     <li><a href="#">Boutique</a></li>
                     <li><a href="#">Découvrir</a></li>
                     <li><a href="#">Aide</a></li>
-                    <li><a href="#">Noël</a></li>
-                    <search>
-                        <form action="/recherche" method="get">
-                            <input
-                                    id="nav-search"
-                                    type="search"
-                                    name="q"
-                                    placeholder="Rechercher..."
-                            />
-                            <button type="submit">Rechercher</button>
-                        </form>
-                    </search>
-                    <li><a href="#">S'inscrire</a></li>
-                    <li><a href="#">Panier</a></li>
-                    <button id="theme-toggle" type="button" Onclick="DarkMode()">
-                        Mode sombre
-                    </button>
+                    <li><a href="#" class="btn-noel">Noël</a></li>
                 </ul>
-
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+                <search class="nav-search-container">
+                    <form action="/recherche" method="get" class="search-form">
+                        <input id="nav-search" type="search" name="q" placeholder="Rechercher" />
+                        <button type="submit" aria-label="Rechercher">Recherche</button>
+                    </form>
+                </search>
+                <div class="nav-actions">
+                    <a href="#">S'inscrire</a>
+                    <a href="#">Panier</a>
+                    <button id="theme-toggle" type="button" onclick="DarkMode()">Mode Sombre</button>
                 </div>
-
             </nav>
         </header>
 
