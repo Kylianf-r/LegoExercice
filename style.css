@@ -1,3 +1,10 @@
+/* dark mode */
+.dark-mode {
+    background-color: rgb(0 0 0);
+    color: white;
+}
+
+/* body */
 body {
     margin: 0;
     font-family: 'Nunito', 'Open Sans', sans-serif;

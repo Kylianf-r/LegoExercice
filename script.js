@@ -12,3 +12,8 @@ const navLinks = document.querySelector('.nav-links');
 hamburger.addEventListener('click', () => {
     navLinks.classList.toggle('active');
 });
+
+function DarkMode() {
+    var darkMode = document.body
+    darkMode.classList.toggle('dark-mode');
+}
