@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Kylian ROSA">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Accueil | Boutique LEGO</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <a href="#" class="logo-link">
+                    <img src="media/logo-lego.jpg" alt="Logo du site" class="logo" />
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#">Boutique</a></li>
+                    <li><a href="#">Découvrir</a></li>
+                    <li><a href="#">Aide</a></li>
+                    <li><a href="#">Noël</a></li>
+                    <search>
+                        <form action="/recherche" method="get">
+                            <input
+                                    id="nav-search"
+                                    type="search"
+                                    name="q"
+                                    placeholder="Rechercher..."
+                            />
+                            <button type="submit">Rechercher</button>
+                        </form>
+                    </search>
+                    <li><a href="#">S'inscrire</a></li>
+                    <li><a href="#">Panier</a></li>
+                    <button id="theme-toggle" type="button" aria-label="Activer le mode sombre" aria-pressed="false">
+                        Mode sombre
+                    </button>
+                </ul>
+
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </nav>
+        </header>
+
+        <section class="information">
+            <div class="contenu">
+                <h2><strong>Partagez l'amour de la brique</strong></h2>
+                <p>Nous le savons bien, un cadeau LEGO® est tellement irrésistible qu’il est difficile de s’en séparer. Mais rien ne vaut le plaisir de trouver le set LEGO idéal pour une personne qui vous est chère et de passer du temps à le construire ensemble.</p>
+            </div>
+
+        </section>
+
+        <h2>
+            Trouve le jouet idéal
+        </h2>
+        <section class="offre">
+            <div class="card">
+                <img src="media/article1.jpg" alt="Lego">
+                <div class="card-container">
+                    <h3>Tableau</h3>
+                    <p>Explore mountains, lakes, and alpine villages.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="media/article2.jpg" alt="Lego">
+                <div class="card-container">
+                    <h3>Disney</h3>
+                    <p>Explore mountains, lakes, and alpine villages.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="media/article3.jpg" alt="Lego">
+                <div class="card-container">
+                    <h3>Architecture</h3>
+                    <p>Explore mountains, lakes, and alpine villages.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="categorie">
+           <div class="contenu">
+               <h2>
+                   Acheter par catégorie
+               </h2>
+           </div>
+        </section>
+    </body>
+    <footer>
+        <p>© 2026 Lego / Kylian ROSA</p>
+    </footer>
+    <script src="script.js"></script>
+</html>
