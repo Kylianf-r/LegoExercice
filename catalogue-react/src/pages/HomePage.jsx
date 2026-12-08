@@ -1,7 +1,7 @@
 import SiteHeader from "../components/layout/SiteHeader";
-import LegoCard from "../components/LegoCard.jsx";
 import SiteFooter from "../components/layout/SiteFooter.jsx";
 import ListLegoCard from "../components/ListLegoCard.jsx";
+import {legos} from "../data/data.js";
 
 export default function HomePage() {
     return (
@@ -17,7 +17,7 @@ export default function HomePage() {
                     </div>
                 </section>
                 <h2>Trouve le jouet idéal</h2>
-                <ListLegoCard />
+                <ListLegoCard legos={legos} />
                 <section className="categorie">
                     <div className="contenu">
                         <h2>

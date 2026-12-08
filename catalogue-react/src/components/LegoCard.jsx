@@ -1,8 +1,6 @@
 import './LegoCard.css'
-import image from '../assets/article1.jpg';
 
-
-export default function LegoCard() {
+export default function LegoCard( {nom, prix, categorie, image}) {
     return (
         <div className="card">
             <img
@@ -10,8 +8,8 @@ export default function LegoCard() {
                 alt="Lego"
             />
             <div className="card-container">
-                <h3>Tableau</h3>
-                <p>Explore mountains, lakes, and alpine villages.</p>
+                <h3>{nom}</h3>
+                <p>{categorie} : {prix}</p>
             </div>
         </div>
     );
