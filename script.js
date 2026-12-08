@@ -5,14 +5,25 @@ const produits = [
     { id: 4, nom: "Sac", prix: 25, categorie: "Accessoires" }
 ];
 
-
-const hamburger = document.querySelector('.hamburger');
-const navLinks = document.querySelector('.nav-links');
-
-hamburger.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
+//Exercice A
+console.log(produits[0].nom);
+//Exercice B
+produits.forEach(function(produit) {
+    console.log(produit.nom);
 });
+//Exercice C
+produits.forEach(function(produit) {
+    console.log(produit.nom + " : " + produit.prix + " €");
+});
+//Exercice D
+const papeterie = produits.filter(function(produit) {
+    return produit.categorie === "Papeterie";
+});
+console.log(papeterie);
 
+
+
+//dark mode
 function DarkMode() {
     var darkMode = document.body
     darkMode.classList.toggle('dark-mode');

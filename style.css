@@ -92,9 +92,15 @@ section {
 
 .search-form input {
     border: none;
-    outline: none;
     width: 100%;
     font-size: 14px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid darkgray;
+    outline-offset: 3px;
 }
 
 .nav-links a {
