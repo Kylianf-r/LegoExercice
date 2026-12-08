@@ -1,0 +1,71 @@
+/* dark mode root */
+:root {
+    font-family:system-ui,Arial,sans-serif;
+    color-scheme:light;
+    --fond:white;
+    --carte:white;
+    --texte:black;
+}
+:root.dark {
+    color-scheme:dark;
+    --fond:black;
+    --carte:black;
+    --texte:white;
+}
+
+/* body */
+body {
+    margin: 0;
+    font-family: 'Nunito', 'Open Sans', sans-serif;
+}
+
+/* contenu */
+img {
+    max-width: 100%;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* Section information */
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+.information {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background-color: #FFD700;
+    color: black;
+}
+
+.contenu {
+    max-width: 800px;
+    text-align: center;
+}
+
+/* section offre : card */
+.offre {
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* responsive */
+@media (min-width: 768px) {
+    .offre {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .offre {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
