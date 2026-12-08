@@ -21,10 +21,14 @@ const papeterie = produits.filter(function(produit) {
 });
 console.log(papeterie);
 
+//dark mode root
+const boutonTheme = document.querySelector("#theme-toggle");
 
+boutonTheme.addEventListener("click", function () {
+    document.documentElement.classList.toggle("dark");
 
-//dark mode
-function DarkMode() {
-    var darkMode = document.body
-    darkMode.classList.toggle('dark-mode');
-}
+    const estSombre = document.documentElement.classList.contains("dark");
+    boutonTheme.textContent = estSombre ? "☀️ Mode clair" : "🌙 Mode sombre";
+    boutonTheme.setAttribute("aria-pressed", String(estSombre));
+});
+

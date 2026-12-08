@@ -1,11 +1,16 @@
-/* dark mode */
-.dark-mode {
-    background-color: rgb(0 0 0);
-    color: white;
+/* dark mode root */
+:root {
+    font-family:system-ui,Arial,sans-serif;
+    color-scheme:light;
+    --fond:white;
+    --carte:white;
+    --texte:black;
 }
-
-.dark-mode .information {
-    color: black;
+:root.dark {
+    color-scheme:dark;
+    --fond:black;
+    --carte:black;
+    --texte:white;
 }
 
 /* body */
@@ -45,6 +50,7 @@ section {
     align-items: center;
     padding: 2rem;
     background-color: #FFD700;
+    color: black;
 }
 
 .contenu {
@@ -88,12 +94,14 @@ section {
     border: none;
     padding: 0;
     margin-right: 8px;
+    color: black;
 }
 
 .search-form input {
     border: none;
     width: 100%;
     font-size: 14px;
+    background-color: white;
 }
 
 a:focus-visible,
@@ -137,6 +145,8 @@ input:focus-visible {
     border: 1px solid #999999;
     border-radius: 3px;
     overflow: hidden;
+    background-color : var(--carte);
+    color : var(--texte);
 }
 
 .card img {
