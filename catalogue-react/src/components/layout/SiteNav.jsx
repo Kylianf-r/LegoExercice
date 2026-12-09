@@ -18,10 +18,10 @@ export default function SiteNav({search , setSearch}) {
                 <img src={logo} alt="Accueil" className="logo" />
             </NavLink>
             <ul className="nav-links">
-                <li><a href="#">Boutique</a></li>
-                <li><a href="#">Découvrir</a></li>
-                <li><a href="#">Aide</a></li>
-                <li><a href="#" className="btn-noel">Noël</a></li>
+                <li><a href="/#information">Découvrir</a></li>
+                <li><a href="/#boutique">Boutique</a></li>
+                <li><a href="/#aide">Aide</a></li>
+                <li><a href="/#" className="btn-noel">Noël</a></li>
             </ul>
             <SearchButton search={search} setSearch={setSearch} />
             <div className="nav-actions">

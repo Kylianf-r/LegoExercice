@@ -21,7 +21,7 @@ export default function HomePage({search, setSearch}) {
         <>
             <SiteHeader search={search} setSearch={setSearch} />
             <main id="contenu">
-                <section className="information">
+                <section id="information"  className="information">
                     <div className="contenu">
                         <h1><strong>Partagez l'amour de la brique</strong></h1>
                         <p>Nous le savons bien, un cadeau LEGO® est tellement irrésistible qu’il est difficile de s’en
@@ -29,7 +29,7 @@ export default function HomePage({search, setSearch}) {
                             vous est chère et de passer du temps à le construire ensemble.</p>
                     </div>
                 </section>
-                <h2>Trouve le jouet idéal</h2>
+                <h2 id="boutique">Trouve le jouet idéal</h2>
                 <LegoFilters
                     categorie={categorie}
                     onCategorieChange={setCategorie}
@@ -38,7 +38,7 @@ export default function HomePage({search, setSearch}) {
                     {visibles.length} lego(s) — {total} €
                 </p>
                 <ListLegoCard legos={visibles} search={search} />
-                <h2>Acheter par catégorie</h2>
+                <h2 id="aide">Acheter par catégorie</h2>
                 <p>Construction avancée, sets à exposer, sets de saison etc...</p>
                 <ListCategorieCard categories={categories} />
             </main>
