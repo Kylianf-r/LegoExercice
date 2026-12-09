@@ -4,6 +4,10 @@
     padding: 20px;
 }
 
+.p-card {
+    text-align : left;
+}
+
 .card {
     display: flex;
     flex-direction: column;

@@ -1,7 +1,9 @@
 import './ThemeButton.css'
 
-export default function ThemeButton() {
+export default function ThemeButton( {sombre, onToggle} ) {
     return(
-        <button id="theme-toggle" type="button" aria-pressed="false">🌙 Mode sombre</button>
+        <button type="button" aria-pressed={sombre} onClick={onToggle}>
+            {sombre ? "☀ Mode clair" : "☾ Mode sombre"}
+        </button>
     )
 }

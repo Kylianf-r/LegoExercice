@@ -1,10 +1,10 @@
 import './SiteHeader.css'
 import SiteNav from "./SiteNav.jsx";
 
-export default function SiteHeader() {
+export default function SiteHeader({ search , setSearch }) {
     return (
         <header>
-            <SiteNav />
+            <SiteNav search={search} setSearch={setSearch} />
         </header>
     )
 }

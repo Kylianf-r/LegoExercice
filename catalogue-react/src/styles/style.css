@@ -28,6 +28,14 @@ h2 {
     text-align: center;
 }
 
+p {
+    text-align: center;
+}
+
+.prix {
+    text-align: left;
+}
+
 /* Section information */
 section {
     display: flex;
@@ -62,10 +70,16 @@ section {
     .offre {
         grid-template-columns: repeat(2, 1fr);
     }
+    .categorie {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (min-width: 1024px) {
     .offre {
         grid-template-columns: repeat(3, 1fr);
+    }
+    .categorie {
+        grid-template-columns: repeat(2, 1fr);
     }
 }

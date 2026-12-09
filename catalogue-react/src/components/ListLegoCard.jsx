@@ -1,10 +1,10 @@
 import LegoCard from "./LegoCard";
-import {legos} from "../data/data.js"
 
-export default function ListLegoCard() {
+export default function ListLegoCard({ legos, search }) {
+    const filteredLegos = legos.filter(lego => lego.nom.toLowerCase().includes(search.toLowerCase()));
     return (
         <section className="offre">
-            {legos.map((lego) => (
+            {filteredLegos.map((lego) => (
                 <LegoCard key={lego.id} {...lego} />
             ))}
         </section>

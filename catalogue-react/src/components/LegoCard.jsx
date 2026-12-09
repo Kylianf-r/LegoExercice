@@ -9,7 +9,7 @@ export default function LegoCard( {nom, prix, categorie, image}) {
             />
             <div className="card-container">
                 <h3>{nom}</h3>
-                <p>{categorie} : {prix}</p>
+                <p className="p-card">{categorie} : {prix} €</p>
             </div>
         </div>
     );

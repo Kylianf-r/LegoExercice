@@ -1,12 +1,25 @@
 import SiteHeader from "../components/layout/SiteHeader";
 import SiteFooter from "../components/layout/SiteFooter.jsx";
 import ListLegoCard from "../components/ListLegoCard.jsx";
-import {legos} from "../data/data.js";
+import {legos, categories} from "../data/data.js";
+import { useState } from "react";
+import LegoFilters from "../components/LegoFilters.jsx";
+import ListCategorieCard from "../components/ListCategorieCard.jsx";
 
-export default function HomePage() {
+export default function HomePage({search, setSearch}) {
+    /*lego visible*/
+    const [categorie, setCategorie] = useState("Toutes");
+    const visibles = legos.filter((p) =>
+        categorie === "Toutes" || p.categorie === categorie
+    );
+    /*compteur*/
+    const total = visibles.reduce(
+        (somme, lego) => somme + lego.prix,
+        0
+    );
     return (
         <>
-            <SiteHeader />
+            <SiteHeader search={search} setSearch={setSearch} />
             <main id="contenu">
                 <section className="information">
                     <div className="contenu">
@@ -17,15 +30,17 @@ export default function HomePage() {
                     </div>
                 </section>
                 <h2>Trouve le jouet idéal</h2>
-                <ListLegoCard legos={legos} />
-                <section className="categorie">
-                    <div className="contenu">
-                        <h2>
-                            Acheter par catégorie
-                        </h2>
-                        <p>Construction avancée, sets à exposer, sets de saison etc...</p>
-                    </div>
-                </section>
+                <LegoFilters
+                    categorie={categorie}
+                    onCategorieChange={setCategorie}
+                />
+                <p className="prix" role="status" aria-live="polite">
+                    {visibles.length} lego(s) — {total} €
+                </p>
+                <ListLegoCard legos={visibles} search={search} />
+                <h2>Acheter par catégorie</h2>
+                <p>Construction avancée, sets à exposer, sets de saison etc...</p>
+                <ListCategorieCard categories={categories} />
             </main>
             <SiteFooter />
         </>
