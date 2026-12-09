@@ -3,6 +3,8 @@ import ThemeButton from '../button/ThemeButton'
 import logo from '../../assets/logo-lego.jpg';
 import SearchButton from "../button/SearchButton.jsx";
 import {useEffect, useState} from "react";
+import { NavLink } from "react-router";
+
 
 export default function SiteNav({search , setSearch}) {
     /*darkmode*/
@@ -12,13 +14,9 @@ export default function SiteNav({search , setSearch}) {
     }, [sombre]);
     return (
         <nav className="navbar">
-            <a href="HomePage.jsx" className="logo-link">
-                <img
-                    src={logo}
-                    alt="Logo du site"
-                    className="logo"
-                />
-            </a>
+            <NavLink to="/" className="logo-link">
+                <img src={logo} alt="Accueil" className="logo" />
+            </NavLink>
             <ul className="nav-links">
                 <li><a href="#">Boutique</a></li>
                 <li><a href="#">Découvrir</a></li>
@@ -27,8 +25,8 @@ export default function SiteNav({search , setSearch}) {
             </ul>
             <SearchButton search={search} setSearch={setSearch} />
             <div className="nav-actions">
-                <a href="#">S'inscrire</a>
-                <a href="#">Panier</a>
+                <NavLink to="/inscription">S'inscrire</NavLink>
+                <NavLink to="/panier">Panier</NavLink>
                 <ThemeButton sombre={sombre} onToggle={() => setSombre(!sombre)} />
             </div>
         </nav>

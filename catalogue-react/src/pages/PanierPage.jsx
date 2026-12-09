@@ -1,0 +1,21 @@
+import SiteHeader from "../components/layout/SiteHeader.jsx";
+import SiteFooter from "../components/layout/SiteFooter.jsx";
+
+export default function PanierPage() {
+    return(
+        <>
+            <SiteHeader />
+            <main id="contenu">
+                <section className="information">
+                    <div className="contenu">
+                        <h1><strong>Partagez l'amour de la brique</strong></h1>
+                        <p>Nous le savons bien, un cadeau LEGO® est tellement irrésistible qu’il est difficile de s’en
+                            séparer. Mais rien ne vaut le plaisir de trouver le set LEGO idéal pour une personne qui
+                            vous est chère et de passer du temps à le construire ensemble.</p>
+                    </div>
+                </section>
+            </main>
+            <SiteFooter />
+        </>
+    )
+}

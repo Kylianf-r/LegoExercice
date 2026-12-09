@@ -1,6 +1,4 @@
 import SiteHeader from "../components/layout/SiteHeader.jsx";
-import ListLegoCard from "../components/ListLegoCard.jsx";
-import {legos} from "../data/data.js";
 import SiteFooter from "../components/layout/SiteFooter.jsx";
 
 export default function InscriptionPage() {
