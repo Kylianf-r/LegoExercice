@@ -1,7 +1,20 @@
 import SiteHeader from "../components/layout/SiteHeader.jsx";
 import SiteFooter from "../components/layout/SiteFooter.jsx";
+import ListEtudiantCard from "../components/ListEtudiantCard.jsx";
+import {useEffect, useState} from "react";
 
 export default function InscriptionPage() {
+    /*API Call*/
+    const [etudiants, setEtudiants] = useState([]);
+    useEffect(() => {
+        fetch("http://localhost:3001/etudiants")
+            .then((response) => {
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                return response.json();
+            })
+            .then((data) => setEtudiants(data))
+            .catch((error) => console.error("Chargement des LEGO", error));
+    }, []);
     return(
         <>
             <SiteHeader />
@@ -14,6 +27,8 @@ export default function InscriptionPage() {
                             vous est chère et de passer du temps à le construire ensemble.</p>
                     </div>
                 </section>
+                <h2>Nos étudiants à Lego</h2>
+                <ListEtudiantCard etudiants={etudiants} />
             </main>
             <SiteFooter />
         </>

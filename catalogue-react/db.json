@@ -10,5 +10,12 @@
     { "id": 2, "nom": "Disney", "image": "https://www.lego.com/cdn/cs/set/assets/blt513f41d5072d6f25/Place_Artwork_Here_(8).jpg?format=webply&fit=crop&quality=55&width=400&dpr=3" },
     { "id": 3, "nom": "Architecture", "image": "https://www.lego.com/cdn/cs/set/assets/blt42a2442dc118b8e4/Place_Artwork_Here_(4).jpg?format=webply&fit=crop&quality=55&width=400&dpr=3" },
     { "id": 3, "nom": "Constructeur", "image": "https://www.lego.com/cdn/cs/set/assets/bltfc44534229259e57/Place_Artwork_Here_(10).jpg?format=webply&fit=crop&quality=60&width=400&dpr=2"}
+  ],
+
+  "etudiants": [
+    { "id": 1, "nom": "Paul", "age" : 18 },
+    { "id": 2, "nom": "Pierre", "age" : 19 },
+    { "id": 3, "nom": "Maxence", "age" : 17 },
+    { "id": 4, "nom": "Rose", "age" : 22 }
   ]
 }

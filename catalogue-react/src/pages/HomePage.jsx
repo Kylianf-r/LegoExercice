@@ -1,12 +1,31 @@
 import SiteHeader from "../components/layout/SiteHeader";
 import SiteFooter from "../components/layout/SiteFooter.jsx";
 import ListLegoCard from "../components/ListLegoCard.jsx";
-import {legos, categories} from "../data/data.js";
-import { useState } from "react";
 import LegoFilters from "../components/LegoFilters.jsx";
 import ListCategorieCard from "../components/ListCategorieCard.jsx";
+import { useState, useEffect } from "react";
 
 export default function HomePage({search, setSearch}) {
+    /*API Call*/
+    const [legos, setLegos] = useState([]);
+    const [categories, setCategories] = useState([]);
+    useEffect(() => {
+        fetch("http://localhost:3001/legos")
+            .then((response) => {
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                return response.json();
+            })
+            .then((data) => setLegos(data))
+            .catch((error) => console.error("Chargement des LEGO", error));
+
+        fetch("http://localhost:3001/categories")
+            .then((response) => {
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                return response.json();
+            })
+            .then((data) => setCategories(data))
+            .catch((error) => console.error("Chargement des catégories", error));
+    }, []);
     /*lego visible*/
     const [categorie, setCategorie] = useState("Toutes");
     const visibles = legos.filter((p) =>
