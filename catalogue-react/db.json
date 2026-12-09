@@ -17,5 +17,13 @@
     { "id": 2, "nom": "Pierre", "age" : 19 },
     { "id": 3, "nom": "Maxence", "age" : 17 },
     { "id": 4, "nom": "Rose", "age" : 22 }
+  ],
+
+  "users": [
+    { "id": 1, "nom": "Paul", "age" : 18, "role" : "user" },
+    { "id": 2, "nom": "Pierre", "age" : 19, "role" : "user" },
+    { "id": 3, "nom": "Maxence", "age" : 17, "role" : "user" },
+    { "id": 4, "nom": "Rose", "age" : 22, "role" : "user" },
+    { "id": 5, "nom": "Admin", "age" : 999, "role" : "admin" }
   ]
 }
